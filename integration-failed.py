@@ -180,8 +180,8 @@ def build_alert_message(cfg: Config, event: Dict[str, Any], total_errors: int) -
     error_msg = body.get("error") or "Unknown error"
 
     return (
-        "⚠️ ThingsBoard TTC - Integration ERROR⚠️\n"
-        "Integration Name : TTC INTEGRATION\n"
+        "⚠️ ThingsBoard BRKS - Integration ERROR⚠️\n"
+        "Integration Name : BRKS INTEGRATION\n"
         f"Integration ID : {cfg.integration_id}\n"
         f"Message        : {message_str}\n"
         f"Latest Time    : {time_str}\n"
